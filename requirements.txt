@@ -45,3 +45,5 @@ uvicorn==0.54.0
 watchdog==7.1.1
 websockets==17.4
 plotly
+openpyxl
+O
