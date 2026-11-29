@@ -9,7 +9,7 @@ def show_dashboard():
     @st.cache_data
     def load_data():
         return pd.read_excel(
-            "Telco_customer_churn.xlsx/Telco_customer_churn.xlsx"
+            "Telco_customer_churn.xlsx"
         )
 
     df = load_data()
